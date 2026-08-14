@@ -1,0 +1,18 @@
+{
+  "name": "ai-playwright-web-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-shaped Playwright web QA: intent actions, self-healing locators, optional LLM planner",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "andepandy",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
